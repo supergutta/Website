@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sittekart</title>
+  <link rel="stylesheet" href="Sittekart_CSS.css">
+  <link rel = "icon" type = "image/png" href = "https://media.snl.no/media/138845/standard_Vestland-fylkesvapen.png">
+</head>
+
+<body>
+
+  <h1>Velg sitteplass eller helt bord</h1>
+
+  <div class="legend">
+    <div class="legend-item"><span class="dot free"></span> Ledig</div>
+    <div class="legend-item"><span class="dot taken"></span> Opptatt</div>
+    <div class="legend-item"><span class="dot selected"></span> Ditt valg (klikk på bord for å velge alle)</div>
+  </div>
+
+  <form class="canteen-floor">
+    <!-- Vinduer langs venstre side -->
+    <div class="windows-left">
+      <span>VINDUER</span>
+    </div>
+
+    <!-- Hovedområde med disk og 3x3 bord -->
+    <div class="main-area">
+      
+      <div class="top-area">
+        <div class="counter">KANTINEDISK</div>
+      </div>
+
+      <div class="tables-grid">
+
+        <!-- RAD 1: Bord 1, Bord 2, Bord 3 -->
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="1"><span class="seat">1</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="2"><span class="seat">2</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="3"><span class="seat">3</span></label>
+          </div>
+          <label class="table table-6">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="1">
+            <span>Bord 1</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="4"><span class="seat">4</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="5"><span class="seat">5</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="6"><span class="seat">6</span></label>
+          </div>
+        </div>
+
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="7"><span class="seat">7</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="8"><span class="seat">8</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="9"><span class="seat">9</span></label>
+          </div>
+          <label class="table table-6">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="2">
+            <span>Bord 2</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="10"><span class="seat">10</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="11"><span class="seat">11</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="12"><span class="seat">12</span></label>
+          </div>
+        </div>
+
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="13"><span class="seat">13</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="14"><span class="seat">14</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="15"><span class="seat">15</span></label>
+          </div>
+          <label class="table table-6">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="3">
+            <span>Bord 3</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="16"><span class="seat">16</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="17"><span class="seat">17</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="18"><span class="seat">18</span></label>
+          </div>
+        </div>
+
+        <!-- RAD 2: Bord 4, Bord 5, Bord 6 -->
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="19"><span class="seat">19</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="20"><span class="seat">20</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="21"><span class="seat">21</span></label>
+          </div>
+          <label class="table table-6">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="4">
+            <span>Bord 4</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="22"><span class="seat">22</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="23"><span class="seat">23</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="24"><span class="seat">24</span></label>
+          </div>
+        </div>
+
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="25"><span class="seat">25</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="26"><span class="seat">26</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="27"><span class="seat">27</span></label>
+          </div>
+          <label class="table table-6">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="5">
+            <span>Bord 5</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="28"><span class="seat">28</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="29"><span class="seat">29</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="30"><span class="seat">30</span></label>
+          </div>
+        </div>
+
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="31"><span class="seat">31</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="32"><span class="seat">32</span></label>
+          </div>
+          <label class="table table-4">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="6">
+            <span>Bord 6</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="33"><span class="seat">33</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="34"><span class="seat">34</span></label>
+          </div>
+        </div>
+
+        <!-- RAD 3: Bord 7, Bord 8, Bord 9 -->
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="35"><span class="seat">35</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="36"><span class="seat">36</span></label>
+          </div>
+          <label class="table table-4">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="7">
+            <span>Bord 7</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="37"><span class="seat">37</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="38"><span class="seat">38</span></label>
+          </div>
+        </div>
+
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="39"><span class="seat">39</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="40"><span class="seat">40</span></label>
+          </div>
+          <label class="table table-4">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="8">
+            <span>Bord 8</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="41"><span class="seat">41</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="42"><span class="seat">42</span></label>
+          </div>
+        </div>
+
+        <div class="table-group">
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="43"><span class="seat">43</span></label>
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="44"><span class="seat">44</span></label>
+          </div>
+          <label class="table table-3">
+            <input type="checkbox" class="table-checkbox" name="bord[]" value="9">
+            <span>Bord 9</span>
+          </label>
+          <div class="seats-row">
+            <label class="seat-wrapper"><input type="checkbox" name="sete[]" value="45"><span class="seat">45</span></label>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="submit-area">
+        <button type="submit" class="btn-submit">Bekreft valgt plass</button>
+      </div>
+  <!-- Inngang nede i høyre hjørne -->
+        <div class="entrance">
+          <span class="entrance-label">INNGANG</span>
+          <div class="entrance-door"></div>
+        </div>
+      </div>
+    </div>
+  </form>
+
+</body>
+</html>

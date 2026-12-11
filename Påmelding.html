@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="no">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Påmelding hos oss!</title>
+    <link rel="stylesheet" href="Påmelding_CSS.css">
+    <link rel="icon" type="image/png" href="https://media.snl.no/media/138845/standard_Vestland-fylkesvapen.png">
+</head>
+
+<body>
+    <header class="topp-bar">
+        <div class="topp-innhold">
+            <a href="hjem.html" class="skole-lenke">
+
+                <img src="https://media.snl.no/media/138845/standard_Vestland-fylkesvapen.png" alt="Vestland fylkesvåpen">
+                <div class="skole-tekst">
+                    <strong>Arna Videregående Skole</strong>
+                    <span>Vestland fylkeskommune</span>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <section class="info-seksjon">
+        <div class="container">
+            <h1>Påmelding til .....</h1>
+
+            <div class="meta-info">
+                <h3> Dato</h3>
+                <h3> Vestlivegen 43, 5260 Indre Arna</h3>
+                <h3> 12 av 12 ledige plasser</h3>
+            </div>
+
+            <p class="ingress">
+                Her kan du skrive en kort beskrivelse av hva som skjer.
+            </p>
+            <p class="brodtekst">
+                Arrangementet er gratis og åpent for elever ved Arna VGS. Alle som ønsker å delta, må melde seg på under.
+            </p>
+        </div>
+    </section>
+
+    <section class="skjema-seksjon">
+        <div class="container">
+            <p class="skjema-intro">Fyll ut feltene under for å melde deg på.</p>
+
+            <form action="#" method="POST">
+                <div class="felt-gruppe">
+                    <label for="navn">Oppgi navnet ditt *</label>
+                    <input type="text" id="navn" name="navn" required>
+                </div>
+
+                <div class="felt-gruppe">
+                    <label for="epost">Oppgi e-postadressen din *</label>
+                    <input type="email" id="epost" name="epost" required>
+                </div>
+
+                <div class="felt-gruppe">
+                    <label for="telefon">Oppgi telefonnummeret ditt *</label>
+                    <div class="telefon-rad">
+                        <select name="landskode" aria-label="Landskode">
+                            <option value="+47">+47</option>
+                            <option value="+46">+46</option>
+                            <option value="+45">+45</option>
+                        </select>
+                        <input type="tel" id="telefon" name="telefon" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="knapp">Meld deg på!</button>
+            </form>
+
+            <footer class="bunn-logo">
+                <img src="https://cdn.recman.io/drive/logo/496/full/290623082940_90634_365696650e9ad78cb9b6504c6e6a70c6b6d7e8ae9be8d599d3edbd31b939b01a261cc08057553acc4c723aa157c3.png" alt="Vestland fylkeskommune logo">
+            </footer>
+        </div>
+    </section>
+</body>
+</html>

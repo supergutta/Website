@@ -1,0 +1,172 @@
+header img {
+	width: 400px;
+	float: right;
+	background-color: DeepSkyBlue;
+	border-radius: 5%;
+
+}
+.glow {
+    animation: imageGlow 2s infinite alternate;
+}
+
+@keyframes imageGlow {
+    from {
+        filter: drop-shadow(0 0 5px Navy);
+    }
+    to {
+        filter:
+            drop-shadow(0 0 30px Navy)
+            drop-shadow(0 0 60px Navy);
+    }
+}
+
+hr {
+	height: 3px;
+	background-color: DeepSkyBlue;
+	border: none;
+}
+
+nav {
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  font-size: 25px;
+  text-shadow:1px 1px 10px Blue, 1px 1px 10px #ccc;
+  font-family: Georgia, fantasy, sans-serif;
+
+}
+
+nav a:link, 
+
+nav a:visited {
+    color: DeepSkyBlue; 
+    text-decoration: none;
+	font-family: Georgia, fantasy, sans-serif;
+
+}
+
+nav a:hover {
+    color: Aqua;
+    text-decoration: underline; 
+	font-family: Georgia, fantasy, sans-serif;
+
+}
+
+body {
+  background-color: #0a0e1a;
+  text-align: center;
+  color: DeepSkyBlue;
+  font-family: Georgia, fantasy, sans-serif;
+
+}
+
+p.Påmelding_Tekst {
+	font-size: 30px;
+	font-family: Georgia, fantasy, sans-serif;
+	color: white;
+}
+
+p.Om-Nettsiden_Tekst {
+	font-size: 30px;
+	font-family: Georgia, fantasy, sans-serif;
+	color: white;
+}
+
+p.Hvor-Finner-Du-Oss_Tekst {
+	font-size: 30px;
+	font-family: Georgia, fantasy, sans-serif;
+	color: white;
+}
+
+
+h3 {
+    font-size: 80px;
+    font-family: Georgia, fantasy, sans-serif;
+	color:DeepSkyBlue;
+	text-shadow:1px 1px 10px Blue, 1px 1px 10px #ccc;
+}
+
+h1.Påmelding {
+	text-align: left;
+	padding: 100px;
+	text-shadow:1px 1px 10px Blue, 1px 1px 10px #ccc;
+	font-family: Georgia, fantasy, sans-serif;
+}
+
+img.Bilde1 {
+	float: right;
+	height: 600px;
+	padding: 70px;
+	margin-top: 180px;
+	font-family: Georgia, fantasy, sans-serif;
+}
+
+.Bilde1 {
+    animation: imageGlow 2s infinite alternate;
+}
+
+@keyframes imageGlow {
+    from {
+        filter: drop-shadow(0 0 5px Navy);
+    }
+    to {
+        filter:
+            drop-shadow(0 0 30px Navy)
+            drop-shadow(0 0 60px Navy);
+    }
+}
+
+
+h1.Om-Nettsiden {	
+	text-align: left;
+	padding: 100px;
+	text-shadow:1px 1px 10px Blue, 1px 1px 10px #ccc;
+	font-family: Georgia, fantasy, sans-serif;
+
+}
+
+h1.Hvor-Finner-Du-Oss {	
+	text-align: left;
+	padding: 100px;
+	text-shadow:1px 1px 10px Blue, 1px 1px 10px #ccc;
+	font-family: Georgia, fantasy, sans-serif;
+
+}
+
+.ramme-lenke {
+	display: inline-block;
+	border: 2px solid DeepSkyBlue;
+	padding: 8px 16px;
+	text-decoration: none;
+	color: DeepSkyBlue;
+    font-family: Georgia, fantasy, sans-serif;	
+}
+
+.menu-container {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	font-size: 30px;
+    font-family: Georgia, fantasy, sans-serif;
+}
+
+.meny {
+	display: flex;
+	justify-content: center;
+	gap: 50px;
+	font-size: 30px;
+	text-shadow:1px 1px 10px Blue, 1px 1px 10px #ccc;
+    font-family: Georgia, fantasy, sans-serif;
+}
+
+.meny a:link, 
+.meny a:visited {
+    color: DeepSkyBlue; 
+    text-decoration: none;
+    font-family: Georgia, fantasy, sans-serif;
+}
+
+.meny a:hover {
+    color: Aqua;
+    text-decoration: underline; 
+}

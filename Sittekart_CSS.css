@@ -1,0 +1,255 @@
+:root {
+  --bg-color: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-color: #1e293b;
+  --table-color: #cbd5e1;
+  --seat-free: #22c55e;
+  --seat-taken: #ef4444;
+  --seat-selected: #3b82f6;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Forklaring (Legend) */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: var(--card-bg);
+  padding: 12px 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.dot.free { background-color: var(--seat-free); }
+.dot.taken { background-color: var(--seat-taken); }
+.dot.selected { background-color: var(--seat-selected); }
+
+/* Kantinerommet: Vindu til venstre + Hovedområde */
+.canteen-floor {
+  position: relative;
+  background: var(--card-bg);
+  border: 4px solid #334155;
+  border-radius: 12px;
+  padding: 25px;
+  width: 100%;
+  max-width: 980px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 25px;
+}
+
+/* Vindu langs venstre side */
+.windows-left {
+  border-left: 6px solid #38bdf8;
+  background-color: #f0f9ff;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0284c7;
+  font-size: 13px;
+  font-weight: bold;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 2px;
+}
+
+.main-area {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Kantinedisk øverst */
+.top-area {
+  margin-bottom: 35px;
+}
+
+.counter {
+  background: #475569;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Fast 3-kolonners rutenett som i bildet */
+.tables-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px 25px;
+  padding: 10px 0;
+}
+
+/* Bord-gruppe */
+.table-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.seats-row {
+  display: flex;
+  gap: 12px;
+}
+
+/* Klikkbart bord */
+.table {
+  background-color: var(--table-color);
+  border: 2px solid #94a3b8;
+  border-radius: 6px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 13px;
+  color: #334155;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s;
+}
+
+.table:hover {
+  border-color: var(--seat-selected);
+  background-color: #e2e8f0;
+}
+
+/* Skjul avkrysningsboksen inni bordet */
+.table-checkbox {
+  display: none;
+}
+
+/* Når hele bordet er valgt */
+.table:has(.table-checkbox:checked) {
+  background-color: var(--seat-selected);
+  border-color: #1d4ed8;
+  color: white;
+}
+
+.table-6 { width: 165px; }
+.table-4 { width: 120px; }
+.table-3 { width: 120px; }
+
+/* Skjul selve avkrysningsboksen for setet */
+.seat-wrapper input[type="checkbox"] {
+  display: none;
+}
+
+/* Stil på stolen */
+.seat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: var(--seat-free);
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+.seat:hover {
+  transform: scale(1.1);
+  filter: brightness(0.95);
+}
+
+/* Når et enkelt sete ELLER hele bordet er valgt */
+.seat-wrapper input[type="checkbox"]:checked + .seat,
+.table-group:has(.table-checkbox:checked) .seat-wrapper input[type="checkbox"]:not(:disabled) + .seat {
+  background-color: var(--seat-selected);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4);
+  transform: scale(1.05);
+}
+
+/* Når stolen er opptatt (disabled) */
+.seat-wrapper input[type="checkbox"]:disabled + .seat {
+  background-color: var(--seat-taken);
+  cursor: not-allowed;
+  opacity: 0.7;
+  transform: none;
+}
+
+/* Send-knapp nederst */
+.submit-area {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.btn-submit {
+  background: var(--seat-selected);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  filter: brightness(0.9);
+}
+
+/* Inngang rotert 90 grader på den høyre ytterrammen */
+.entrance {
+  position: absolute;
+  right: -4px; /* Matcher den 4px tykke høyre ytterrammen */
+  bottom: 24px; /* Justerer høyden slik at den ligger på linje med den blå knappen */
+  display: flex;
+  flex-direction: row; /* Tekst til venstre, døråpning på selve rammen til høyre */
+  align-items: center;
+  gap: 8px;
+}
+
+.entrance-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg); /* Samme leseretning som VINDUER på venstre side */
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #475569;
+}
+
+.entrance-door {
+  width: 8px;
+  height: 95px;
+  background-color: var(--bg-color); /* Matcher bakgrunnsfargen utenfor rammen */
+  border-left: 3px solid var(--seat-free); /* Grønn dørterskel på innsiden */
+  border-top: 3px solid #334155;
+  border-bottom: 3px solid #334155;
+}
+

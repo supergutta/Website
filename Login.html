@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="no">
+<head>
+    <meta charset="utf-8">
+    <title>LOGG IN</title>
+    <link rel="stylesheet" href="Login_CSS.css">
+    <link rel = "icon" type = "image/png" href = "https://media.snl.no/media/138845/standard_Vestland-fylkesvapen.png">
+    <style>
+       a.active{
+        color:rgb(0, 191, 255);
+       }
+       a.notactive{
+        color:brown
+       }
+    </style>
+
+</head>
+
+<body>
+    <div class="page-container">
+
+        <div class="visual-panel">
+            <div class="logo"></div>
+            <a class="back-link" href="hjem.html">Gå tilbake til hjemmesiden! &rarr;</a>
+            <div class="headline-container">
+                <div class="carousel-dots">
+                    <span></span>
+                    <span></span>
+                    <span class="active"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-panel">
+            <div class="form-header">
+                <h1>Logg inn!</h1>
+                <p>Trenger du en konto hos oss? <a href="Signin.html">Lag en konto!</a></p>
+            </div>
+
+            <form class="signin-form">
+                <div class="input-row">
+                    <input type="text" placeholder="Brukernavn eller email" value="">
+                    <input type="text" placeholder="Passord">
+                </div>
+               
+                <div class="password-wrapper">
+                    <span class="toggle-password">👁</span>
+                </div>
+
+                <button type="submit" class="btn-primary">Logg inn</button>
+            </form>
+        </div>
+    </div>
+</body>

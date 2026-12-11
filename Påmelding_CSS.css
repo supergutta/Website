@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #1f2937;
+  line-height: 1.6;
+  background-color: #f4f1ea; /* Varm beige bunn som i eksempelet */
+}
+
+/* Sentrert spalte for innholdet */
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 1. Toppmeny med Vestland-blå farge */
+.topp-bar {
+  background-color: #005b82;
+  padding: 16px 20px;
+}
+
+.topp-innhold {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skole-lenke {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.skole-lenke:hover {
+  opacity: 0.9;
+}
+
+.skole-lenke img {
+  height: 44px;
+  width: auto;
+}
+
+.skole-tekst {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.skole-tekst strong {
+  font-size: 1.05rem;
+}
+
+.skole-tekst span {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* 2. Hvit infodel øverst */
+.info-seksjon {
+  background-color: #ffffff;
+  padding: 45px 0 40px 0;
+  border-bottom: 1px solid #e5e0d8;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 22px;
+}
+
+h3 {
+	font-size: 20px;
+	color: black;
+}
+
+.meta-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 32px;
+}
+
+.ingress {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+  color: grey;
+}
+
+.brodtekst {
+  color: grey;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+/* 3. Beige skjemadel nederst */
+.skjema-seksjon {
+  background-color: #f4f1ea;
+  padding: 40px 0 60px 0;
+}
+
+.skjema-intro {
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+.felt-gruppe {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #111827;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #005b82;
+}
+
+.telefon-rad {
+  display: flex;
+  gap: 12px;
+}
+
+.telefon-rad select {
+  width: 110px;
+  flex-shrink: 0;
+}
+
+/* Avrundet knapp som i eksempelet */
+.knapp {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  background-color: #005b82;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.knapp:hover {
+  background-color: #004361;
+}
+
+/* Diskret logo nederst på siden */
+.bunn-logo {
+  margin-top: 45px;
+  text-align: center;
+}
+
+.bunn-logo img {
+  height: 36px;
+  width: auto;
+  opacity: 0.85;
+}
