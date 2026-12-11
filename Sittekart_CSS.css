@@ -49,6 +49,49 @@ body {
 .dot.taken { background-color: var(--seat-taken); }
 .dot.selected { background-color: var(--seat-selected); }
 
+/* 1. Toppmeny med Vestland-blå farge */
+.topp-bar {
+  background-color: #005b82;
+  padding: 16px 20px;
+}
+
+.topp-innhold {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skole-lenke {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.skole-lenke:hover {
+  opacity: 0.9;
+}
+
+.skole-lenke img {
+  height: 44px;
+  width: auto;
+}
+
+.skole-tekst {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.skole-tekst strong {
+  font-size: 1.05rem;
+}
+
+.skole-tekst span {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
 /* Kantinerommet: Vindu til venstre + Hovedområde */
 .canteen-floor {
   position: relative;
