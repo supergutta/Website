@@ -166,6 +166,21 @@ h1.Hvor-Finner-Du-Oss {
     font-family: Georgia, fantasy, sans-serif;
 }
 
+.maps-knapp {
+  display: inline-block;
+  background-color: #0066a1; /* Blåfarge som matcher Vestland-logoen */
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.maps-knapp:hover {
+  background-color: #004c7a; /* Mørkere blå når du holder musepekeren over */
+}
+
 .meny a:hover {
     color: Aqua;
     text-decoration: underline; 
