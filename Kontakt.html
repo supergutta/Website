@@ -4,34 +4,59 @@
     <meta charset="utf-8"/>
     <title>Kontakt Oss!</title>
     <link rel="stylesheet" href="NETTSIDE_CSS.css">
-    <link rel = "icon" type = "image/png" href = "https://media.snl.no/media/138845/standard_Vestland-fylkesvapen.png">
+    <link rel="icon" type="image/png" href="https://media.snl.no/media/138845/standard_Vestland-fylkesvapen.png">
     <style>
-       a.active{
-        color:rgb(0, 191, 255);
+       a.active {
+           color: rgb(0, 191, 255);
        }
-       a.notactive{
-        color:brown
+       a.notactive {
+           color: brown;
        }
     </style>
-
 </head>
 
-<header>
-     <img src="https://cdn.recman.io/drive/logo/496/full/290623082940_90634_365696650e9ad78cb9b6504c6e6a70c6b6d7e8ae9be8d599d3edbd31b939b01a261cc08057553acc4c723aa157c3.png" href="hjem.html">
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="https://cdn.recman.io/drive/logo/496/full/290623082940_90634_365696650e9ad78cb9b6504c6e6a70c6b6d7e8ae9be8d599d3edbd31b939b01a261cc08057553acc4c723aa157c3.png" alt="Vestland fylkeskommune logo">
+        </a>
         <nav>
-			<a href="Signin.html" class="ramme-lenke">LAG EN KONTO</a>
+            <a href="Signin.html" class="ramme-lenke">LAG EN KONTO</a>
             <a class="notactive" href="Login.html" class="ramme-lenke">LOGG INN</a>
-            <a class="notactive" href="index.html" >Hjem</a>
+            <a class="notactive" href="index.html">Hjem</a>
             <a class="notactive" href="Påmelding.html">Påmelding</a>
             <a class="notactive" href="Sittekart.html">Sittekart</a>
             <a class="active" href="Kontakt.html">Kontakt-Oss</a>
         </nav>
-    <hr>
+        <hr>
+    </header>
 
- </header>
- <p>Kontakt-oss</p>
- 
- <body>
- 
- 
- </body>
+    <main>
+        <form action="#" method="POST">
+            <p>Kontakt oss</p>
+            <p>Har du spørsmål eller tilbakemeldinger? Fyll ut feltene under, så svarer vi deg så raskt som mulig.</p>
+
+            <label for="navn">Navn</label>
+            <input type="text" id="navn" name="navn" placeholder="Ditt fulle navn" required>
+
+            <label for="epost">E-post</label>
+            <input type="email" id="epost" name="epost" placeholder="navn@eksempel.no" required>
+
+            <label for="telefon">Telefon (valgfritt)</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="+47 000 00 000">
+
+            <label for="emne">Emne</label>
+            <input type="text" id="emne" name="emne" placeholder="Hva gjelder henvendelsen?" required>
+
+            <label for="melding">Melding</label>
+            <textarea id="melding" name="melding" placeholder="Skriv din melding her..." required></textarea>
+
+            <button type="submit">Send melding</button>
+
+            <p>Vi svarer vanligvis innen 1–2 virkedager.</p>
+        </form>
+    </main>
+
+</body>
+</html>
